@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>解决方案 - 琼宇数据</title>
+  <meta name="description" content="琼宇数据面向企业提供集团级数据底座、跨系统数据集成、主数据管理、数据共享交换等解决方案。">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="琼宇数据首页">
+      <span class="logo-mark">琼</span>
+      <span class="logo-text"><strong>琼宇数据</strong><small>QIONGYU DATA</small></span>
+    </a>
+
+    <nav class="nav" id="mainNav">
+      <div class="nav-item"><a class="nav-link" href="index.html">首页</a></div>
+      <div class="nav-item">
+        <a class="nav-link" href="products.html">产品
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </a>
+        <div class="dropdown">
+          <a class="dd-link" href="products.html#datacenter">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span>
+            <span><strong>数据中台</strong><span>全链路数据治理一站式平台</span></span>
+          </a>
+          <a class="dd-link" href="products.html#ai">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg></span>
+            <span><strong>AI智能体平台</strong><span>企业级智能体开发与运营</span></span>
+          </a>
+          <a class="dd-link" href="products.html#exchange">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></svg></span>
+            <span><strong>数据共享交换</strong><span>跨部门跨系统安全共享</span></span>
+          </a>
+          <a class="dd-link" href="products.html#masterdata">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span><strong>主数据管理</strong><span>企业级主数据统一管控</span></span>
+          </a>
+          <a class="dd-link" href="products.html#aiml">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg></span>
+            <span><strong>人工智能与机器学习</strong><span>NLP、CV、语音识别等 AI 能力</span></span>
+          </a>
+          <a class="dd-link" href="products.html#analytics">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="7"/><rect x="12" y="6" width="3" height="11"/><rect x="17" y="13" width="3" height="4"/></svg></span>
+            <span><strong>数据分析与可视化</strong><span>多维分析与可视化洞察</span></span>
+          </a>
+        </div>
+      </div>
+      <div class="nav-item active">
+        <a class="nav-link" href="solutions.html">解决方案
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </a>
+        <div class="dropdown">
+          <a class="dd-link" href="solutions.html#groupdb">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>
+            <span><strong>集团级数据底座</strong><span>统一管控与业务自治</span></span>
+          </a>
+          <a class="dd-link" href="solutions.html#solution-integration">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M10 6h4a4 4 0 0 1 4 4v4"/><path d="M6 10v4a4 4 0 0 0 4 4h4"/></svg></span>
+            <span><strong>跨系统数据集成</strong><span>打通异构系统数据流转</span></span>
+          </a>
+          <a class="dd-link" href="solutions.html#solution-enterprise-md">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M8 10h.01M16 10h.01M8 14h.01M16 14h.01"/></svg></span>
+            <span><strong>企业级主数据管理</strong><span>统一编码与同步分发</span></span>
+          </a>
+          <a class="dd-link" href="solutions.html#solution-datacenter">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span>
+            <span><strong>数据中台建设</strong><span>全链路数据治理底座</span></span>
+          </a>
+          <a class="dd-link" href="solutions.html#solution-ai">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg></span>
+            <span><strong>AI 智能体应用</strong><span>企业知识库与智能体运营</span></span>
+          </a>
+          <a class="dd-link" href="solutions.html#solution-exchange">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></svg></span>
+            <span><strong>数据共享交换</strong><span>跨部门跨系统安全共享</span></span>
+          </a>
+          <a class="dd-link" href="solutions.html#solution-masterdata">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span><strong>主数据管理</strong><span>四大能力构建统一标准</span></span>
+          </a>
+          <a class="dd-link" href="solutions.html#solution-aiml">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg></span>
+            <span><strong>AI 与机器学习应用</strong><span>NLP、CV、语音能力落地</span></span>
+          </a>
+          <a class="dd-link" href="solutions.html#solution-analytics">
+            <span class="dd-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="7"/><rect x="12" y="6" width="3" height="11"/><rect x="17" y="13" width="3" height="4"/></svg></span>
+            <span><strong>数据分析与可视化</strong><span>多维分析与经营看板</span></span>
+          </a>
+        </div>
+      </div>
+      <div class="nav-item"><a class="nav-link" href="cases.html">项目案例</a></div>
+      <div class="nav-item"><a class="nav-link" href="about.html">关于我们</a></div>
+    </nav>
+
+    <div class="header-actions">
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">首页</a><span>/</span><span>解决方案</span></div>
+    <h1>让数据治理真正适配您的业务</h1>
+    <p>面向企业集团，提供从规划、建设到运营的完整解决方案，兼顾统一管控与业务灵活，让数据资产持续增值。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="about.html#contact">获取定制方案
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="btn btn-ghost" href="cases.html">查看落地案例</a>
+    </div>
+  </div>
+</section>
+
+<!-- 场景方案 -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">场景化解决方案</span>
+      <h2>选择适合您的数据治理路径</h2>
+      <p class="section-desc">不同组织的管理边界与业务目标各不相同，我们提供可组合、可分步落地的方案组合。</p>
+    </div>
+
+    <div class="tab-panel active" data-panel="solutions" data-tab-panel="enterprise" id="enterprise">
+      <div class="solution-grid">
+        <article class="solution-card reveal">
+          <span class="solution-num">01</span>
+          <span class="corner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          <h4>集团级数据底座</h4>
+          <p>一集团一中台、一公司一空间、一场景一空间，在统一标准与安全底线之上，保留子公司业务灵活性，降低重复建设投入。</p>
+          <a class="link-arrow" href="#groupdb">方案详情
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+        <article class="solution-card reveal d1" id="solution-integration">
+          <span class="solution-num">02</span>
+          <span class="corner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          <h4>跨系统数据集成</h4>
+          <p>打通 ERP、CRM、MES、WMS、PLM 等异构系统，支持事件触发、中台调度与实时分发，实现数据无缝流转。</p>
+          <a class="link-arrow" href="products.html#datacenter">了解产品
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+        <article class="solution-card reveal d2" id="solution-enterprise-md">
+          <span class="solution-num">03</span>
+          <span class="corner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+          <h4>企业级主数据管理</h4>
+          <p>聚焦客户、产品、供应商等核心主数据，实现统一编码、统一标准、统一管控与同步分发，消除多头维护。</p>
+          <a class="link-arrow" href="products.html#datacenter">了解产品
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 集团级数据底座深潜 -->
+<section class="section soft" id="groupdb">
+  <div class="container">
+    <div class="about-intro">
+      <div class="reveal">
+        <span class="eyebrow">重点方案 · 集团级数据底座</span>
+        <h2>统一管控与业务自治<br>不再二选一</h2>
+        <p>大型集团的数据管理常常陷入两难：总部需要统一管控与全局视角，子公司则需要灵活使用与快速响应。过度集中会压制创新，过度分散又难以形成合力。</p>
+        <p>琼宇数据采用「物理集中、逻辑隔离、分层授权」的架构，在集团层面统一部署数据中台，为每个子公司分配独立数据空间，并支持按业务场景创建场景级子空间。</p>
+        <ul class="detail-points">
+          <li>一集团一中台：统筹建设，节约基础设施成本</li>
+          <li>一公司一空间：按需分配，子公司无需重复建设</li>
+          <li>一场景一空间：财务、营销、生产等场景安全隔离</li>
+        </ul>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="about.html#contact">预约演示</a>
+          <a class="btn btn-light" href="cases.html">查看标杆案例</a>
+        </div>
+      </div>
+      <div class="architecture reveal d1">
+        <div class="arch-layer highlight">
+          <span class="tag">应用层</span>
+          <div class="items"><span>集团经营驾驶舱</span><span>业务分析</span><span>数据门户</span></div>
+        </div>
+        <div class="arch-layer">
+          <span class="tag">服务层</span>
+          <div class="items"><span>指标服务</span><span>API 服务</span><span>报表服务</span></div>
+        </div>
+        <div class="arch-layer">
+          <span class="tag">治理层</span>
+          <div class="items"><span>数据标准</span><span>数据质量</span><span>元数据</span><span>数据安全</span></div>
+        </div>
+        <div class="arch-layer">
+          <span class="tag">存储层</span>
+          <div class="items"><span>主题模型</span><span>数仓分层</span><span>数据湖</span></div>
+        </div>
+        <div class="arch-layer">
+          <span class="tag">集成层</span>
+          <div class="items"><span>实时归集</span><span>批量归集</span><span>文件交换</span></div>
+        </div>
+        <div class="arch-layer highlight">
+          <span class="tag">数据源</span>
+          <div class="items"><span>ERP</span><span>CRM</span><span>MES</span><span>WMS</span><span>财务系统</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 方案价值 -->
+<section class="section">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">方案价值</span>
+      <h2>统筹与自治兼得，构建可持续数据能力</h2>
+    </div>
+    <div class="value-grid">
+      <div class="value-card reveal">
+        <span class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+        <div><h4>统一管控，灵活创新</h4><p>集团统一数据标准与安全底线，子公司保留业务自主权，既避免「一管就死」，也杜绝「一放就乱」。</p></div>
+      </div>
+      <div class="value-card reveal d1">
+        <span class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+        <div><h4>降低重复投资</h4><p>各子公司共用一套基础设施，无需分别采购、部署与运维，整体降低集团数字化投入成本。</p></div>
+      </div>
+      <div class="value-card reveal">
+        <span class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-5 4 4 5-7"/></svg></span>
+        <div><h4>数据资产全局可见</h4><p>集团首次拥有可信、实时的全域数据视图，核心指标从人工汇总变为自动刷新，决策周期显著缩短。</p></div>
+      </div>
+      <div class="value-card reveal d1">
+        <span class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+        <div><h4>敏捷响应业务变化</h4><p>场景空间支持快速试错与迭代，新应用上线周期大幅压缩，让数据更快服务业务。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 实施路径 -->
+<section class="section soft">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">实施路径</span>
+      <h2>四步稳步推进，让方案真正落地</h2>
+      <p class="section-desc">以「规划—试点—推广—运营」的节奏推进，控制风险，持续兑现数据价值。</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <h4>现状调研与规划</h4>
+        <p>梳理业务目标、数据资产与系统现状，明确建设范围与优先级，形成可执行的整体规划。</p>
+      </div>
+      <div class="step reveal d1">
+        <h4>试点场景建设</h4>
+        <p>选择高价值场景先行落地，验证产品能力与治理机制，快速形成可见成果。</p>
+      </div>
+      <div class="step reveal d2">
+        <h4>全域推广复制</h4>
+        <p>沉淀标准、模型与实施模板，逐步推广至更多部门与子公司，扩大治理覆盖面。</p>
+      </div>
+      <div class="step reveal d3">
+        <h4>持续运营优化</h4>
+        <p>建立数据运营机制与指标体系，持续监测质量与使用情况，推动数据价值持续释放。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 产品级解决方案 -->
+<section class="section" id="product-solutions">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">产品级解决方案</span>
+      <h2>围绕产品能力，匹配具体建设场景</h2>
+      <p class="section-desc">从数据底座到智能应用，每个产品都有对应的落地路径与方案组合，可按需选用、分步实施。</p>
+    </div>
+    <div class="solution-grid">
+      <article class="solution-card reveal">
+        <span class="solution-num">04</span>
+        <span class="corner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        <h4>数据中台建设方案</h4>
+        <p>从数据归集、标准、质量到数据服务，搭建企业统一的数据底座，支撑报表分析与业务应用快速构建。</p>
+        <a class="link-arrow" href="#solution-datacenter">方案详情
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+      <article class="solution-card reveal d1">
+        <span class="solution-num">05</span>
+        <span class="corner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        <h4>AI 智能体应用方案</h4>
+        <p>基于企业知识库与 RAG 检索，构建客服、办公、运维等场景智能体，统一开发、运营与效果优化。</p>
+        <a class="link-arrow" href="#solution-ai">方案详情
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+      <article class="solution-card reveal d2">
+        <span class="solution-num">06</span>
+        <span class="corner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        <h4>数据共享交换方案</h4>
+        <p>建立资源目录与共享通道，打通跨部门、跨系统数据，实现按需共享、全程留痕、安全可控。</p>
+        <a class="link-arrow" href="#solution-exchange">方案详情
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+      <article class="solution-card reveal">
+        <span class="solution-num">07</span>
+        <span class="corner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        <h4>主数据管理方案</h4>
+        <p>围绕客户、物料、供应商等核心主数据，统一编码与数据口径，建立权威、可信、可复用的主数据体系。</p>
+        <a class="link-arrow" href="#solution-masterdata">方案详情
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+      <article class="solution-card reveal d1">
+        <span class="solution-num">08</span>
+        <span class="corner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        <h4>AI 与机器学习应用方案</h4>
+        <p>将 NLP、计算机视觉、语音识别等能力嵌入质检、文档处理、客服等场景，形成可规模化落地的智能应用。</p>
+        <a class="link-arrow" href="#solution-aiml">方案详情
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+      <article class="solution-card reveal d2">
+        <span class="solution-num">09</span>
+        <span class="corner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+        <h4>数据分析与可视化方案</h4>
+        <p>搭建经营看板、自助分析与可视化大屏，多维度洞察业务趋势，让管理者基于数据快速决策。</p>
+        <a class="link-arrow" href="#solution-analytics">方案详情
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 产品解决方案详情 -->
+<section class="section soft" id="solution-details">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">方案详情</span>
+      <h2>每个产品，都有可落地的实施路径</h2>
+      <p class="section-desc">围绕业务痛点拆解方案内容、整体架构与落地方式，帮助您快速判断适配场景与建设重点。</p>
+    </div>
+
+    <div class="product-detail" id="solution-datacenter">
+      <div class="detail-copy reveal">
+        <span class="eyebrow">产品解决方案 · 数据中台</span>
+        <h2>从数据归集到数据服务<br>构建企业统一数据底座</h2>
+        <p>面向数据分散、口径不一、重复建设等问题，以「理、采、存、管、用」为主线，建设覆盖数据全生命周期的企业级数据中台，让数据资产持续沉淀、快速复用。</p>
+        <ul class="detail-points">
+          <li>数据归集：批量与实时接入 ERP、MES、CRM 等异构系统，形成统一数据入口</li>
+          <li>标准与质量：内置行业数据字典与质量规则，支持落标检查与问题闭环整改</li>
+          <li>模型与指标：分层建设主题模型与指标体系，统一业务口径，减少重复加工</li>
+          <li>数据服务：一键发布 API、报表与数据集，支撑经营分析与业务应用</li>
+        </ul>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="about.html#contact">预约演示</a>
+          <a class="btn btn-light" href="products.html#datacenter">查看产品</a>
+        </div>
+      </div>
+      <div class="architecture reveal d1">
+        <div class="arch-layer highlight"><span class="tag">应用层</span><div class="items"><span>经营驾驶舱</span><span>自助分析</span><span>数据门户</span></div></div>
+        <div class="arch-layer"><span class="tag">服务层</span><div class="items"><span>指标服务</span><span>API 服务</span><span>数据集</span></div></div>
+        <div class="arch-layer"><span class="tag">治理层</span><div class="items"><span>数据标准</span><span>数据质量</span><span>元数据</span><span>数据安全</span></div></div>
+        <div class="arch-layer"><span class="tag">存储层</span><div class="items"><span>贴源层</span><span>明细层</span><span>汇总层</span><span>应用层</span></div></div>
+        <div class="arch-layer highlight"><span class="tag">数据源</span><div class="items"><span>ERP</span><span>MES</span><span>CRM</span><span>WMS</span><span>财务系统</span></div></div>
+      </div>
+    </div>
+
+    <div class="product-detail" id="solution-ai">
+      <div class="detail-copy reveal">
+        <span class="eyebrow">产品解决方案 · AI 智能体平台</span>
+        <h2>把企业知识与业务数据<br>变成可运营的智能体</h2>
+        <p>面向知识分散、重复问答多、AI 应用难落地的问题，基于企业知识库、业务数据与大模型，构建统一开发、统一运营的智能体平台，让业务部门低门槛用上 AI。</p>
+        <ul class="detail-points">
+          <li>知识接入：制度、文档、工单等多源知识统一入库，支持按部门与角色隔离权限</li>
+          <li>智能体编排：可视化配置提示词、工具与工作流，业务人员也能参与构建</li>
+          <li>RAG 检索：回答有依据、可溯源，降低模型幻觉，提升答案可信度</li>
+          <li>运营评测：调用日志、效果评分与持续优化闭环，跟踪智能体业务价值</li>
+        </ul>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="about.html#contact">预约演示</a>
+          <a class="btn btn-light" href="products.html#ai">查看产品</a>
+        </div>
+      </div>
+      <div class="architecture reveal d1">
+        <div class="arch-layer highlight"><span class="tag">应用层</span><div class="items"><span>智能客服</span><span>办公助手</span><span>运维助手</span></div></div>
+        <div class="arch-layer"><span class="tag">智能体层</span><div class="items"><span>工作流编排</span><span>工具调用</span><span>多轮对话</span></div></div>
+        <div class="arch-layer"><span class="tag">知识层</span><div class="items"><span>文档解析</span><span>向量检索</span><span>知识图谱</span></div></div>
+        <div class="arch-layer"><span class="tag">模型层</span><div class="items"><span>通用大模型</span><span>行业模型</span><span>私有化模型</span></div></div>
+        <div class="arch-layer highlight"><span class="tag">数据源</span><div class="items"><span>制度文档</span><span>业务系统</span><span>工单记录</span></div></div>
+      </div>
+    </div>
+
+    <div class="product-detail" id="solution-exchange">
+      <div class="detail-copy reveal">
+        <span class="eyebrow">产品解决方案 · 数据共享交换平台</span>
+        <h2>让数据在部门与系统之间<br>安全有序地流动</h2>
+        <p>面向系统割裂、共享无据可依、接口重复开发等问题，建设统一的资源目录、交换通道与 API 服务能力，实现数据资源一本账、共享流程全线上、交换过程全留痕。</p>
+        <ul class="detail-points">
+          <li>资源目录：统一编目、挂接与发布，快速发现可共享的数据资源</li>
+          <li>共享通道：支持库表、文件、API 等多种交换方式，兼顾定时与实时</li>
+          <li>授权审批：申请、审批、授权、回收全流程线上化，责任清晰可追溯</li>
+          <li>安全审计：脱敏、加密与调用日志，满足数据安全与合规要求</li>
+        </ul>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="about.html#contact">预约演示</a>
+          <a class="btn btn-light" href="products.html#exchange">查看产品</a>
+        </div>
+      </div>
+      <div class="architecture reveal d1">
+        <div class="arch-layer highlight"><span class="tag">共享门户</span><div class="items"><span>资源目录</span><span>共享申请</span><span>我的数据</span></div></div>
+        <div class="arch-layer"><span class="tag">服务层</span><div class="items"><span>API 网关</span><span>数据服务</span><span>消息通知</span></div></div>
+        <div class="arch-layer"><span class="tag">交换层</span><div class="items"><span>库表交换</span><span>文件交换</span><span>实时同步</span></div></div>
+        <div class="arch-layer"><span class="tag">管控层</span><div class="items"><span>授权审批</span><span>脱敏加密</span><span>安全审计</span></div></div>
+        <div class="arch-layer highlight"><span class="tag">数据源</span><div class="items"><span>业务系统</span><span>数据中台</span><span>外部单位</span></div></div>
+      </div>
+    </div>
+
+    <div class="product-detail" id="solution-masterdata">
+      <div class="detail-copy reveal">
+        <span class="eyebrow">产品解决方案 · 主数据管理平台</span>
+        <h2>统一核心主数据<br>建立企业权威数据源</h2>
+        <p>面向客户、物料、供应商等核心数据多头维护、口径不一的问题，以四大核心能力构建企业级统一数据标准，建立权威、可信、可复用的主数据体系。</p>
+        <ul class="detail-points">
+          <li>全域统一集成：统一数据标准与数据口径，提升业务与管理水平</li>
+          <li>数据指标锚定：提供行业通用数据字典方案，支持个性化配置</li>
+          <li>数据质量保障：提供完备的数据治理方案，保障决策的效率</li>
+          <li>长效稳定运维：强化运维管理，确保主数据项目的预期效果得到实现</li>
+        </ul>
+        <div class="product-tags" style="margin-bottom:26px"><span>有组织</span><span>有标准</span><span>有制度</span><span>有系统</span></div>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="about.html#contact">预约演示</a>
+          <a class="btn btn-light" href="products.html#masterdata">查看产品</a>
+        </div>
+      </div>
+      <div class="architecture reveal d1">
+        <div class="arch-layer highlight"><span class="tag">应用层</span><div class="items"><span>主数据门户</span><span>数据服务</span><span>变更订阅</span></div></div>
+        <div class="arch-layer"><span class="tag">管理层</span><div class="items"><span>客户主数据</span><span>物料主数据</span><span>供应商主数据</span></div></div>
+        <div class="arch-layer"><span class="tag">治理层</span><div class="items"><span>数据标准</span><span>查重合并</span><span>质量校验</span></div></div>
+        <div class="arch-layer"><span class="tag">集成层</span><div class="items"><span>实时分发</span><span>批量同步</span><span>接口服务</span></div></div>
+        <div class="arch-layer highlight"><span class="tag">数据源</span><div class="items"><span>ERP</span><span>CRM</span><span>SRM</span><span>MES</span></div></div>
+      </div>
+    </div>
+
+    <div class="product-detail" id="solution-aiml">
+      <div class="detail-copy reveal">
+        <span class="eyebrow">产品解决方案 · 人工智能与机器学习</span>
+        <h2>把 AI 能力嵌入业务流程<br>形成可落地的智能应用</h2>
+        <p>基于深度学习与机器学习技术，提供自然语言处理、计算机视觉、语音识别等 AI 能力，结合企业数据与知识，从场景选择、数据准备到服务上线提供端到端支持。</p>
+        <ul class="detail-points">
+          <li>能力预置：NLP、CV、语音识别等常用 AI 能力开箱可用</li>
+          <li>模型训练：支持数据标注、训练、微调与版本管理，持续提升效果</li>
+          <li>服务管理：统一模型服务发布、调用监控与弹性扩缩容</li>
+          <li>场景落地：覆盖智能质检、文档处理、客服等场景验证与规模化推广</li>
+        </ul>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="about.html#contact">预约演示</a>
+          <a class="btn btn-light" href="products.html#aiml">查看产品</a>
+        </div>
+      </div>
+      <div class="architecture reveal d1">
+        <div class="arch-layer highlight"><span class="tag">应用层</span><div class="items"><span>智能质检</span><span>文档识别</span><span>智能客服</span></div></div>
+        <div class="arch-layer"><span class="tag">服务层</span><div class="items"><span>模型 API</span><span>批处理任务</span><span>推理服务</span></div></div>
+        <div class="arch-layer"><span class="tag">模型层</span><div class="items"><span>NLP 模型</span><span>CV 模型</span><span>语音模型</span></div></div>
+        <div class="arch-layer"><span class="tag">数据层</span><div class="items"><span>训练数据</span><span>标注数据</span><span>特征库</span></div></div>
+        <div class="arch-layer highlight"><span class="tag">算力层</span><div class="items"><span>GPU 资源</span><span>训练集群</span><span>推理集群</span></div></div>
+      </div>
+    </div>
+
+    <div class="product-detail" id="solution-analytics">
+      <div class="detail-copy reveal">
+        <span class="eyebrow">产品解决方案 · 数据分析与可视化</span>
+        <h2>从数据到洞察<br>让经营决策更快一步</h2>
+        <p>面向报表分散、口径不一、分析依赖 IT 的问题，提供多维分析、自助探索与可视化大屏能力，帮助业务人员自主获取数据、搭建看板，管理层随时掌握关键指标。</p>
+        <ul class="detail-points">
+          <li>指标体系：统一指标定义与计算口径，避免同名不同义</li>
+          <li>自助分析：拖拽式探索与下钻，业务人员零代码完成分析</li>
+          <li>可视化大屏：预置模板与组件，快速搭建经营看板与分析主题</li>
+          <li>移动适配：PC 与移动端同步查看，关键指标随时掌握</li>
+        </ul>
+        <div class="detail-actions">
+          <a class="btn btn-primary" href="about.html#contact">预约演示</a>
+          <a class="btn btn-light" href="products.html#analytics">查看产品</a>
+        </div>
+      </div>
+      <div class="architecture reveal d1">
+        <div class="arch-layer highlight"><span class="tag">展现层</span><div class="items"><span>经营看板</span><span>可视化大屏</span><span>移动端</span></div></div>
+        <div class="arch-layer"><span class="tag">分析层</span><div class="items"><span>多维分析</span><span>下钻探索</span><span>预警订阅</span></div></div>
+        <div class="arch-layer"><span class="tag">指标层</span><div class="items"><span>原子指标</span><span>派生指标</span><span>指标口径</span></div></div>
+        <div class="arch-layer"><span class="tag">数据层</span><div class="items"><span>明细数据</span><span>汇总数据</span><span>实时数据</span></div></div>
+        <div class="arch-layer highlight"><span class="tag">数据源</span><div class="items"><span>数据中台</span><span>业务系统</span><span>外部数据</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <span class="logo-mark">琼</span>
+          <span class="logo-text"><strong>琼宇数据</strong><small>QIONGYU DATA</small></span>
+        </a>
+        <p>琼宇数据专注数据治理与数据智能，以数据中台、主数据管理、数据共享交换与 AI 智能体平台为核心，通过「产品 + 培训 + 陪跑」模式，助力客户成为数据治理实战专家。</p>
+        <div class="footer-contact">
+          <a href="tel:+8613175372242"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>刘先生 +86 131 7537 2242</a>
+          <a href="tel:+8613348728489"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>周先生 +86 133 4872 8489</a>
+          <a href="mailto:zhouxiangchao685@163.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>zhouxiangchao685@163.com</a>
+          <a href="about.html#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>深圳市南山区粤海街道高新区社区高新南九道53号航空航天大厦2号楼505</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>产品</h4>
+        <a href="products.html#datacenter">数据中台</a>
+        <a href="products.html#ai">AI 智能体平台</a>
+        <a href="products.html#aiml">人工智能与机器学习</a>
+        <a href="products.html#analytics">数据分析与可视化</a>
+        <a href="products.html#exchange">数据共享交换平台</a>
+        <a href="products.html#masterdata">主数据管理平台</a>
+      </div>
+      <div class="footer-col">
+        <h4>解决方案</h4>
+        <a href="solutions.html#groupdb">集团级数据底座</a>
+        <a href="solutions.html#solution-integration">跨系统数据集成</a>
+        <a href="solutions.html#solution-enterprise-md">企业级主数据管理</a>
+      </div>
+      <div class="footer-col">
+        <h4>关于</h4>
+        <a href="about.html">公司简介</a>
+        <a href="cases.html">项目案例</a>
+        <a href="about.html#honor">核心能力</a>
+        <a href="about.html#history">发展历程</a>
+        <a href="about.html#contact">联系我们</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 深圳市琼宇数据科技有限公司 · 让数据好管好用</span>
+      <span><a href="#">隐私政策</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="返回顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
