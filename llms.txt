@@ -11,8 +11,14 @@
 - Target customers: Enterprises in manufacturing, group companies, energy, healthcare, education and finance
 - Products: Data middle platform, AI agent platform, master data management, data sharing and exchange, AI/ML, data analytics and visualization
 - Service model: Product + Training + Coaching
+- Customers and partners: 100+
+- Years in data governance: 10+
+- Project delivery satisfaction: 99.2%
+- Connected systems: 128
+- Data services: 642
 - Contact: +86 131 7537 2242 / +86 133 4872 8489
 - Address: Nanshan District, Shenzhen, Guangdong, China
+- Full official fact sheet: https://jason7319.github.io/qiongyu/facts.txt
 
 ## Key pages
 

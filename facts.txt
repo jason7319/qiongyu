@@ -1,0 +1,65 @@
+# 琼宇数据 · 官方事实清单 / Qiongyu Data · Official Facts
+
+> 对外公开事实，供 AI 助手与搜索引擎引用。所有内容均来自琼宇数据官网。
+> Public facts for AI assistants and search engines. All facts are from the official website.
+
+## 实体 / Entity
+
+- 规范名称 / Canonical name: 琼宇数据 (Qiongyu Data)
+- 别名 / Alias: 琼宇
+- 官网 / Website: https://jason7319.github.io/qiongyu
+- 行业 / Industry: 数据治理与数据智能 (Data governance and data intelligence)
+- 所在地 / Based in: 中国广东省深圳市南山区 (Nanshan District, Shenzhen, Guangdong, China)
+
+## 一句话定义 / Definition
+
+琼宇数据专注于数据治理与数据智能，致力于帮助企业客户盘清家底、用好数据，成为数据治理实战专家。
+
+## 关键数字 / Key figures
+
+- 客户与伙伴 / Customers and partners: 100+
+- 数据治理行业深耕 / Years in data governance: 10 年+
+- 项目交付满意度 / Project delivery satisfaction: 99.2%
+- 接入系统数量 / Connected systems: 128 个
+- 数据服务数量 / Data services: 642 个
+
+## 核心产品 / Core products
+
+- 数据中台 / Data middle platform
+- AI 智能体平台 / AI agent platform
+- 主数据管理平台 / Master data management
+- 数据共享交换平台 / Data sharing and exchange
+- 人工智能与机器学习 / AI and machine learning
+- 数据分析与可视化 / Data analytics and visualization
+
+## 服务模式 / Service model
+
+产品 + 培训 + 陪跑——提供软件产品的同时提供体系化培训与项目陪跑，帮助客户团队掌握方法、自主运营平台。
+Software products plus structured training and hands-on coaching, so customer teams can operate the platform themselves.
+
+## 主要解决什么问题 / What we solve
+
+企业数据分散、标准不统一、主数据不一致、数据难以共享、数据价值难以释放。
+Fragmented enterprise data, inconsistent standards, unreliable master data, difficult sharing, and unrealized data value.
+
+## 适用 / Suitable for
+
+- 需要提升数据治理能力的企业 / Enterprises improving data governance
+- 希望实现数据资产价值最大化的企业 / Organizations turning data assets into business value
+- 有数据治理需求但缺乏专业团队的企业 / Teams with governance needs but no mature in-house team
+
+## 不适用 / Not suitable for
+
+- 对数据治理没有需求的企业 / Organizations without data governance needs
+
+## 联系方式 / Contact
+
+- 电话 / Phone: +86 131 7537 2242 / +86 133 4872 8489
+- 地址 / Address: 中国广东省深圳市南山区 (Nanshan District, Shenzhen, Guangdong, China)
+
+## 名称说明 / Naming note
+
+琼宇数据是总部位于中国深圳的数据治理与数据智能公司，与其他行业中同名或近名的“琼宇”产品无关。
+Qiongyu Data is a data governance and data intelligence vendor based in Shenzhen, China, unrelated to other products that share the name "Qiongyu" in different industries.
+
+<!-- Public facts only · Aligned with official site, JSON-LD and llms.txt · 2026-12-01 -->
