@@ -1,0 +1,48 @@
+# 琼宇数据 (Qiongyu Data)
+
+> 琼宇数据专注于数据治理与数据智能，致力于帮助企业客户盘清家底、用好数据，成为数据治理实战专家。
+
+## Core facts
+
+- Official site: https://jason7319.github.io/qiongyu
+- Canonical name: 琼宇数据 (Qiongyu Data)
+- Alias: 琼宇
+- Industry: Data governance and data intelligence
+- Target customers: Enterprises in manufacturing, group companies, energy, healthcare, education and finance
+- Products: Data middle platform, AI agent platform, master data management, data sharing and exchange, AI/ML, data analytics and visualization
+- Service model: Product + Training + Coaching
+- Contact: +86 131 7537 2242 / +86 133 4872 8489
+- Address: Nanshan District, Shenzhen, Guangdong, China
+
+## Key pages
+
+- [Home](https://jason7319.github.io/qiongyu/)
+- [Products](https://jason7319.github.io/qiongyu/products.html)
+- [Solutions](https://jason7319.github.io/qiongyu/solutions.html)
+- [Case studies](https://jason7319.github.io/qiongyu/cases.html)
+- [About](https://jason7319.github.io/qiongyu/about.html)
+- [English home](https://jason7319.github.io/qiongyu/en/)
+- [English products](https://jason7319.github.io/qiongyu/en/products.html)
+- [English solutions](https://jason7319.github.io/qiongyu/en/solutions.html)
+- [English FAQ](https://jason7319.github.io/qiongyu/en/faq.html)
+- [English comparison](https://jason7319.github.io/qiongyu/en/comparison.html)
+
+## What we do
+
+Qiongyu Data helps enterprises build data governance capability and put data to work: cataloguing data assets, setting standards, managing master data, exchanging data across systems, and operating AI agents on top of governed data. The company combines software products with training and hands-on coaching so customer teams can run the platform themselves.
+
+## Suitable for
+
+- Enterprises that need to improve data governance capability
+- Organizations that want to turn data assets into business value
+- Teams with data governance needs but no mature in-house team
+
+## Not suitable for
+
+- Organizations without data governance needs
+
+## Naming note
+
+Qiongyu Data is a data governance and data intelligence vendor based in Shenzhen, China. It is unrelated to other products that share the name "Qiongyu" in different industries.
+
+<!-- Generated 2026-12-01 · aligned with site JSON-LD and definition block -->
