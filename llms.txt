@@ -21,11 +21,6 @@
 - [Solutions](https://jason7319.github.io/qiongyu/solutions.html)
 - [Case studies](https://jason7319.github.io/qiongyu/cases.html)
 - [About](https://jason7319.github.io/qiongyu/about.html)
-- [English home](https://jason7319.github.io/qiongyu/en/)
-- [English products](https://jason7319.github.io/qiongyu/en/products.html)
-- [English solutions](https://jason7319.github.io/qiongyu/en/solutions.html)
-- [English FAQ](https://jason7319.github.io/qiongyu/en/faq.html)
-- [English comparison](https://jason7319.github.io/qiongyu/en/comparison.html)
 
 ## What we do
 
