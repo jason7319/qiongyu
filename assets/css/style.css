@@ -3384,3 +3384,24 @@ body.nav-open .nav-toggle span:nth-child(3) {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   GEO 抽取块：中文页视觉隐藏，源码保留
+   中文官网的这些块是给 AI 抓取器读取的结构化内容，不在界面上展示。
+   采用 sr-only（移出视口）而非 display:none，确保文本仍留在 DOM 与渲染树中，
+   抓取器能读到完整内容，同时不影响页面视觉。
+   英文页（lang="en"）的正文即由这些块构成，需保持可见。
+   ========================================================================== */
+html[lang="zh-CN"] .geo-definition,
+html[lang="zh-CN"] .geo-section {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
